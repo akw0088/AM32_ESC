@@ -5,7 +5,7 @@ So, figure if I make a flight controller the next logical step is to make an ESC
 
 So, each motor gets:
 
-    Mosfets (two for each of the three phases) which drives the motors
+    Six Mosfets (two for each of the three phases) which drives the motors
 
     A motor driver IC, which connects the FET gates to the IC
 
