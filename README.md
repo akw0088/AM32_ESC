@@ -3,7 +3,8 @@ AM32 4in1 ESC
 
 So, figure if I make a flight controller the next logical step is to make an ESC
 
-So, each motor gets 6 Mosfets (two for each of the three phases) which drives the motors
+So, each motor gets:
+    Mosfets (two for each of the three phases) which drives the motors
 
     A motor driver IC, which connects the FET gates to the IC
 
