@@ -1,7 +1,7 @@
 # AM32_ESC
 AM32 4in1 ESC
 
-So, figure if I make a flight controller the next logical step is to make an ESC
+So, figure if I make a flight controller the next logical step is to make an 4in1 Electronic Speed Controller (ESC)
 
 So, each motor gets:
 
