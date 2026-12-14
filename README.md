@@ -18,7 +18,7 @@ So, each of the four motors gets:
 
 Relatively simple in comparison to the flight controller, but the components I have chosen initially seem way too big to fit in between 30.5x30.5 mounting holes (Using a 35mm x 35mm PCB currently)
 
-So I'll need to choose new fets, current sense resistors, a differ STM32 package etc
+So I'll need to choose new fets, current sense resistors, a different STM32 package etc
 
 
 Referenced:
