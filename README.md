@@ -3,7 +3,7 @@ AM32 4in1 ESC
 
 So, figure if I make a flight controller the next logical step is to make an 4in1 Electronic Speed Controller (ESC)
 
-So, each motor gets:
+So, each of the four motors gets:
 
     Six Mosfets (two for each of the three phases) which drives the motors
 
