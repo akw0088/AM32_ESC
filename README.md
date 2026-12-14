@@ -7,9 +7,9 @@ So, each of the four motors gets:
 
     Six Mosfets (two for each of the three phases) which drives the motors
 
-    A motor driver IC, which connects the FET gates to the IC
+    A motor driver IC, which connects the FET gates to the MCU
 
-    A STM32 IC, which drives the motor driver using PWM, who in terms gets commands over DSHOT
+    A STM32 MCU, which drives the motor driver using PWM, who in terms gets commands over DSHOT
 
     A Current Sense Amplifier to measure the current through the FETs for telemetry
     
