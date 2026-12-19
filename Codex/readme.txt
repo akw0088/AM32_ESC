@@ -1,0 +1,1 @@
+Had OpenAI Codex (GPT-6.3 Astra Medium) take the half routed project from Altium to KiCAD, and it says it finished. This may or may not work, but figure I can take it's routes and position adjustments from here and add it to my altium project. Use at your own risk.
